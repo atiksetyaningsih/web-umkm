@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Kripik Usus Sendangrejo</title>
+  <meta name="description" content="Kripik Usus Sendangrejo: cemilan renyah, gurih, dan berkualitas. Pesan sekarang!" />
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logo_usus.png">
+  <link rel="apple-touch-icon" href="images/logo_usus.png">
+
+  <!-- OPEN GRAPH (WhatsApp / aaPanel preview) -->
+  <meta property="og:title" content="Kripik Usus Sendangrejo" />
+  <meta property="og:description" content="Cemilan autentik renyah & gurih. Pesan via WhatsApp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo_usus.png" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS & JS -->
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body data-bs-theme="light">
+  <header class="navbar navbar-expand-lg sticky-top" id="navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+        <img src="images/logo_usus.jpg" alt="Logo Kripik Usus Sendangrejo" class="rounded" style="height: 48px; width: 48px; object-fit: cover;">
+        <div>
+          <div class="navbar-title">Kripik Usus Sendangrejo</div>
+          <small class="navbar-subtitle">By Mas Galih</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link fw-600" href="#menu">Menu</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-warning btn-sm fw-bold" href="https://wa.me/6287838385085">Pesan</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION - GoFood Style -->
+    <section id="home" class="hero-section text-white" style="background: linear-gradient(135deg, #1a3a52 0%, #2c5aa0 100%); min-height: 100vh; display: flex; align-items: center;">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold mb-3">
+              Kripik Usus Sendangrejo
+            </h1>
+            <p class="lead mb-4" style="font-size: 1.2rem; opacity: 0.95;">
+              Cemilan lokal berkualitas tinggi dengan rasa autentik & tekstur renyah yang sempurna. Pilihan tepat untuk keluarga Indonesia.
+            </p>
+            <div class="d-flex gap-3 flex-wrap mb-4">
+              <div class="stat-item">
+                <div class="stat-value"><i class="bi bi-house-heart-fill text-gold icon-lg"></i> UMKM</div>
+                <div class="stat-label">Produk rumahan</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value"><i class="bi bi-basket text-gold icon-lg"></i> Fresh</div>
+                <div class="stat-label">Goreng harian</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value"><i class="bi bi-shield-check text-gold icon-lg"></i> Bersih</div>
+                <div class="stat-label">Tanpa pengawet</div>
+              </div>
+            </div>
+            <div class="d-grid gap-3 d-sm-flex">
+              <a class="btn btn-warning btn-lg fw-bold" href="https://wa.me/6287838385085?text=Halo%20saya%20ingin%20pesan%20Kripik%20Usus%20Sendangrejo" target="_blank" rel="noopener">
+                <i class="bi bi-whatsapp me-1"></i> Pesan via WhatsApp
+              </a>
+              <a class="btn btn-outline-light btn-lg fw-bold" href="#menu">
+                <i class="bi bi-chevron-down me-1"></i> Lihat Menu
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <div class="hero-product-wrapper">
+              <img src="images/produk.png" alt="Kripik Usus Sendangrejo" class="hero-product-image img-fluid">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO SECTION -->
+    <section class="py-4" style="background: #f8f9fa;">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-6 col-md-4">
+            <div class="info-card">
+              <div style="font-size: 1.5rem; margin-bottom: 8px;"><i class="bi bi-truck text-gold icon-xl"></i></div>
+              <h6 class="fw-bold" style="font-size: 0.95rem;">Pengiriman Cepat</h6>
+              <small class="text-muted" style="font-size: 0.8rem;">1-2 hari</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="info-card">
+              <div style="font-size: 1.5rem; margin-bottom: 8px;"><i class="bi bi-check2-circle text-gold icon-xl"></i></div>
+              <h6 class="fw-bold" style="font-size: 0.95rem;">Kualitas Premium</h6>
+              <small class="text-muted" style="font-size: 0.8rem;">Bahan pilihan</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="info-card">
+              <div style="font-size: 1.5rem; margin-bottom: 8px;"><i class="bi bi-cash-coin text-gold icon-xl"></i></div>
+              <h6 class="fw-bold" style="font-size: 0.95rem;">Harga Bersaing</h6>
+              <small class="text-muted" style="font-size: 0.8rem;">Promo spesial</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU/PRODUCT SECTION -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <h2 class="h1 fw-bold text-center mb-5"><i class="bi bi-bag-check-fill text-warning me-2"></i> Menu Produk</h2>
+        
+        <div class="row g-4 justify-content-center">
+          <!-- Product Card - Single Product -->
+          <div class="col-lg-6">
+            <div class="product-card">
+              <div class="product-badge"><i class="bi bi-star-fill me-1"></i> Best Seller</div>
+              <img src="images/usus.jpg" alt="Kripik Usus Sendangrejo Rasa Original" class="product-image">
+              <div class="product-info">
+                <h5 class="product-name">Kripik Usus Sendangrejo - Rasa Original</h5>
+                <div class="product-rating">
+                  <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </span>
+                </div>
+                <p class="product-desc small text-muted">
+                  Renyah, gurih, dan bikin nagih. Bumbu khas Sendangrejo yang pas di lidah. Sempurna untuk teman kopi, bekal, atau hadiah spesial.
+                </p>
+                <div class="product-specs">
+                  <span class="spec-tag"><i class="bi bi-box-seam me-1"></i>100 gram</span>
+                  <span class="spec-tag"><i class="bi bi-fire me-1"></i>Gurih Khas</span>
+                  <span class="spec-tag"><i class="bi bi-stars me-1"></i>Renyah</span>
+                  <span class="spec-tag"><i class="bi bi-clock-history me-1"></i>Tahan 2 minggu</span>
+                </div>
+                <div class="product-features">
+                  <div class="feature-check"><i class="bi bi-check2-circle text-success me-1"></i> Produk Rumahan</div>
+                  <div class="feature-check"><i class="bi bi-check2-circle text-success me-1"></i> Tanpa Pengawet</div>
+                  <div class="feature-check"><i class="bi bi-check2-circle text-success me-1"></i> Goreng Segar Harian</div>
+                </div>
+                <div class="product-price-section">
+                  <div class="price">
+                    <span class="fw-bold text-dark">Rp 12.000</span>
+                    <span class="text-muted ms-2 small">/ 100g</span>
+                  </div>
+                  <small class="text-muted">Hemat untuk pembelian dalam jumlah besar</small>
+                </div>
+                <a class="btn btn-warning w-100 fw-bold btn-lg" href="https://wa.me/6287838385085?text=Halo%20saya%20ingin%20pesan%20Kripik%20Usus%20Sendangrejo%20Rasa%20Original" target="_blank" rel="noopener">
+                  <i class="bi bi-bag-plus me-1"></i> Pesan Sekarang
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+      <div class="container">
+        <h2 class="h1 fw-bold text-center mb-5">Mengapa Memilih Kami?</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-basket text-warning"></i></div>
+              <h5>Bahan Berkualitas</h5>
+              <p>Usus ayam pilihan, tepung premium, bumbu khas racikan sendiri tanpa pengawet.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-shield-check text-warning"></i></div>
+              <h5>Proses Higienis</h5>
+              <p>Diproduksi di dapur yang bersih, dan aman dikonsumsi keluarga.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-heart-fill text-warning"></i></div>
+              <h5>Cita Rasa Autentik</h5>
+              <p>Resep turun temurun dengan bumbu khas yang membuat cemilan ini tak terlupakan.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-lightning-charge-fill text-warning"></i></div>
+              <h5>Pengiriman Responsif</h5>
+              <p>Order via WhatsApp, kirim cepat, packaging aman & rapi. Kepuasan pelanggan prioritas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPS SECTION -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="h1 fw-bold text-center mb-4"><i class="bi bi-geo-alt-fill text-warning me-2"></i>Lokasi Kami</h2>
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="location-info">
+              <h5 class="fw-bold mb-3">Kripik Usus Sendangrejo</h5>
+              <p class="mb-3">
+                <i class="bi bi-geo-alt-fill text-warning me-2"></i>
+                <strong>Alamat:</strong><br>
+                Sendangrejo, Tancep, Ngawen, Gunung Kidul
+              </p>
+              <p class="mb-3">
+                <i class="bi bi-telephone-fill text-warning me-2"></i>
+                <strong>Telepon:</strong><br>
+                <a href="https://wa.me/6287838385085" class="text-decoration-none text-warning fw-bold">0878-3838-5085</a>
+              </p>
+              <p class="mb-3">
+                <i class="bi bi-clock-fill text-warning me-2"></i>
+                <strong>Jam Operasional:</strong><br>
+                Senin - Minggu: 09:00 - 17:00 WIB
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-4 mt-lg-0">
+            <div class="maps-container" style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(26, 58, 82, 0.1);">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.05628408946404!2d110.67272582491637!3d-7.800353336372595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a490026ff56dd%3A0xa288ff091a87b15c!2sKRIPIK%20USUS%20SENDANGREJO!5e0!3m2!1sid!2sid!4v1768868715308!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #d4a574 0%, #c9944d 100%);">
+      <div class="container text-center">
+        <h2 class="h1 fw-bold mb-3">Siap Memesan?</h2>
+        <p class="lead mb-4">Hubungi kami via WhatsApp untuk order, konsultasi, atau pertanyaan apapun!</p>
+        <a class="btn btn-light btn-lg fw-bold" href="https://wa.me/6287838385085" target="_blank" rel="noopener">
+          <i class="bi bi-chat-dots-fill me-1"></i> Chat Sekarang
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4" style="background: #1a3a52; color: white;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h6 class="fw-bold mb-2 text-white">Kripik Usus Sendangrejo</h6>
+          <p class="small mb-2 text-white">By Mas Galih</p>
+          <p class="small text-white mb-0">
+            Cemilan lokal berkualitas tinggi untuk keluarga Indonesia.<br>
+            Pesan via WhatsApp: <a href="https://wa.me/6287838385085" class="text-warning text-decoration-none fw-bold">0878-3838-5085</a>
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <h6 class="fw-bold mb-3 text-white">Ikuti Kami</h6>
+          <div class="d-flex gap-2 flex-wrap justify-content-md-end">
+            <a class="btn btn-sm btn-outline-light" href="https://wa.me/6287838385085">WhatsApp</a>
+            <a class="btn btn-sm btn-outline-light" href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.2); margin: 1.5rem 0;">
+      <p class="text-center small text-white mb-0">&copy; 2025 Kripik Usus Sendangrejo. </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
